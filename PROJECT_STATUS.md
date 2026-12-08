@@ -48,3 +48,9 @@ Comprovar que encontros aparecem após o mínimo e continuam possíveis; checar 
 - Observação de UX: seleção previamente preenchida com custos antigos mostrou 11/7 e Next bloqueado. Usar Auto-select recalculou para 7/7 e liberou Next; Svarog iniciou 0/7. Reavaliar auto-seleção na troca de deuses/perfis. Não alterar automaticamente o perfil/divindade.
 - Não se iniciou campanha. Não se gastaram Pontos Divinos. Saves existentes não foram abertos. Jogo fechado após QA.
 - Permanecem SEM TESTE: frequência empírica em turnos reais, chance por evento no gerador de mapas, eventual repetição no cooperativo, consumo/recompensa das escolhas. A filtragem de chances está verificada estaticamente e sem erro de carga, mas não comprova distribuição temporal de longo prazo.
+
+## 2026-12-08 — oito jovens sem filtros corrigidos
+- Antes: 24 encontros, mas 8 jovens (IDs 25–32) sem barreira de turno ou raridade.
+- Agora: 24 encontros filtrados; jovens iniciam elegibilidade nos turnos 20–29, com chance de 10% quando avaliados. Branch de reparo isolada e backup.
+- Futuro: conferir carregamento, ocorrência em campanhas descartáveis e repetição/coop antes de integrar ao principal.
+
