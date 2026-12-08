@@ -533,4 +533,40 @@
     <SkillSubskill Value="SUBSKILL-BITE" />
     <SkillGroupFilter Value="FCP_YOUNG_WOLF" />
   </SKILL-FCP_YOUNG_WOLF_ACTIVE>
+  <SKILL-FCP_NATURAL_GRIFFIN Rarity="0">
+    <DescriptionInfo Name="DES_FCP_NATURAL_GRIFFIN" Description="DES_FCP_NATURAL_GRIFFIN_DES" IconName="FCPSignatureGriffin" />
+    <BaseEssence Amount="5" Tag="TAG-ESSENCE_GRAY" />
+    <SkillSubskill Value="SUBSKILL-FCP_NATURAL_GRIFFIN" />
+    <SkillGroupFilter Value="FCP_NATURAL_GRIFFIN" />
+  </SKILL-FCP_NATURAL_GRIFFIN>
+  <SKILL-FCP_NATURAL_KIRIN Rarity="0">
+    <DescriptionInfo Name="DES_FCP_NATURAL_KIRIN" Description="DES_FCP_NATURAL_KIRIN_DES" IconName="FCPSignatureKirin" />
+    <BaseEssence Amount="5" Tag="TAG-ESSENCE_GRAY" />
+    <SkillSubskill Value="SUBSKILL-FCP_NATURAL_KIRIN" />
+    <SkillGroupFilter Value="FCP_NATURAL_KIRIN" />
+  </SKILL-FCP_NATURAL_KIRIN>
+  <SKILL-FCP_NATURAL_PHOENIX Rarity="0">
+    <DescriptionInfo Name="DES_FCP_NATURAL_PHOENIX" Description="DES_FCP_NATURAL_PHOENIX_DES" IconName="FCPSignaturePhoenix" />
+    <BaseEssence Amount="5" Tag="TAG-ESSENCE_GRAY" />
+    <SkillSubskill Value="SUBSKILL-FCP_NATURAL_PHOENIX" />
+    <SkillGroupFilter Value="FCP_NATURAL_PHOENIX" />
+  </SKILL-FCP_NATURAL_PHOENIX>
+  <SKILL-FCP_NATURAL_UNICORN Rarity="0">
+    <DescriptionInfo Name="DES_FCP_NATURAL_UNICORN" Description="DES_FCP_NATURAL_UNICORN_DES" IconName="FCPSignatureUnicorn" />
+    <BaseEssence Amount="5" Tag="TAG-ESSENCE_GRAY" />
+    <SkillSubskill Value="SUBSKILL-FCP_NATURAL_UNICORN" />
+    <SkillGroupFilter Value="FCP_NATURAL_UNICORN" />
+  </SKILL-FCP_NATURAL_UNICORN>
+  <SKILL-FCP_NATURAL_BASILISK Rarity="0">
+    <DescriptionInfo Name="DES_FCP_NATURAL_BASILISK" Description="DES_FCP_NATURAL_BASILISK_DES" IconName="FCPSignatureBasilisk" />
+    <BaseEssence Amount="5" Tag="TAG-ESSENCE_GRAY" />
+    <SkillSubskill Value="SUBSKILL-FCP_NATURAL_BASILISK" />
+    <SkillGroupFilter Value="FCP_NATURAL_BASILISK" />
+  </SKILL-FCP_NATURAL_BASILISK>
+  <SKILL-FCP_NATURAL_WOLF Rarity="0">
+    <DescriptionInfo Name="DES_FCP_NATURAL_WOLF" Description="DES_FCP_NATURAL_WOLF_DES" IconName="FCPSignatureWolf" />
+    <BaseEssence Amount="5" Tag="TAG-ESSENCE_GRAY" />
+    <SkillSubskill Value="SUBSKILL-FCP_NATURAL_WOLF" />
+    <SkillGroupFilter Value="FCP_NATURAL_WOLF" />
+  </SKILL-FCP_NATURAL_WOLF>
 </SKILLS_1_NATURAL>

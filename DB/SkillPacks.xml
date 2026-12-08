@@ -5,6 +5,7 @@
     <GuarantedSkill Value="SKILL-FCP_STORM_TALONS" />
     <GuarantedSkill Value="SKILL-FCP_KEEN_EYES" />
     <GuarantedSkill Value="SKILL-FCP_SWIFT_WINGS" />
+    <GuarantedSkill Value="SKILL-FCP_NATURAL_GRIFFIN" />
     <SkillGroupFilters>
       <SkillGroupSingleFilter Name="Fallback" Requirement="NecessaryType" />
     </SkillGroupFilters>
@@ -13,6 +14,7 @@
     <RarityRange MinimumCount="0" MaximumCount="100" />
     <GuarantedSkill Value="SKILL-FCP_ANCESTRAL_BLESSING" />
     <GuarantedSkill Value="SKILL-FCP_ANCIENT_WISDOM" />
+    <GuarantedSkill Value="SKILL-FCP_NATURAL_KIRIN" />
     <SkillGroupFilters>
       <SkillGroupSingleFilter Name="Fallback" Requirement="NecessaryType" />
     </SkillGroupFilters>
@@ -32,6 +34,7 @@
     <GuarantedSkill Value="SKILL-FCP_EMBER_BURST" />
     <GuarantedSkill Value="SKILL-FCP_FIRE_IMMUNE" />
     <GuarantedSkill Value="SKILL-FCP_EMBER_HEART" />
+    <GuarantedSkill Value="SKILL-FCP_NATURAL_PHOENIX" />
     <SkillGroupFilters>
       <SkillGroupSingleFilter Name="Fallback" Requirement="NecessaryType" />
     </SkillGroupFilters>
@@ -40,6 +43,7 @@
     <RarityRange MinimumCount="0" MaximumCount="100" />
     <GuarantedSkill Value="SKILL-FCP_LUNAR_HEALING" />
     <GuarantedSkill Value="SKILL-FCP_MOON_BLESSED" />
+    <GuarantedSkill Value="SKILL-FCP_NATURAL_UNICORN" />
     <SkillGroupFilters>
       <SkillGroupSingleFilter Name="Fallback" Requirement="NecessaryType" />
     </SkillGroupFilters>
@@ -57,6 +61,7 @@
     <RarityRange MinimumCount="0" MaximumCount="100" />
     <GuarantedSkill Value="SKILL-FCP_PETRIFYING_GAZE" />
     <GuarantedSkill Value="SKILL-FCP_POISON_SKIN" />
+    <GuarantedSkill Value="SKILL-FCP_NATURAL_BASILISK" />
     <SkillGroupFilters>
       <SkillGroupSingleFilter Name="Fallback" Requirement="NecessaryType" />
     </SkillGroupFilters>
@@ -65,6 +70,7 @@
     <RarityRange MinimumCount="0" MaximumCount="100" />
     <GuarantedSkill Value="SKILL-FCP_MOON_HOWL" />
     <GuarantedSkill Value="SKILL-FCP_NIGHT_HUNTER" />
+    <GuarantedSkill Value="SKILL-FCP_NATURAL_WOLF" />
     <SkillGroupFilters>
       <SkillGroupSingleFilter Name="Fallback" Requirement="NecessaryType" />
     </SkillGroupFilters>
@@ -73,6 +79,7 @@
     <RarityRange MinimumCount="0" MaximumCount="100" />
     <GuarantedSkill Value="SKILL-FCP_CHILD_GRIFFIN_GROW" />
     <GuarantedSkill Value="SKILL-FCP_CHILD_GRIFFIN_GROW_UP" />
+    <GuarantedSkill Value="SKILL-FCP_NATURAL_GRIFFIN" />
     <SkillGroupFilters>
       <SkillGroupSingleFilter Name="Fallback" Requirement="NecessaryType" />
     </SkillGroupFilters>
@@ -81,6 +88,7 @@
     <RarityRange MinimumCount="0" MaximumCount="100" />
     <GuarantedSkill Value="SKILL-FCP_CHILD_KIRIN_GROW" />
     <GuarantedSkill Value="SKILL-FCP_CHILD_KIRIN_GROW_UP" />
+    <GuarantedSkill Value="SKILL-FCP_NATURAL_KIRIN" />
     <SkillGroupFilters>
       <SkillGroupSingleFilter Name="Fallback" Requirement="NecessaryType" />
     </SkillGroupFilters>
@@ -97,6 +105,7 @@
     <RarityRange MinimumCount="0" MaximumCount="100" />
     <GuarantedSkill Value="SKILL-FCP_CHILD_PHOENIX_GROW" />
     <GuarantedSkill Value="SKILL-FCP_CHILD_PHOENIX_GROW_UP" />
+    <GuarantedSkill Value="SKILL-FCP_NATURAL_PHOENIX" />
     <SkillGroupFilters>
       <SkillGroupSingleFilter Name="Fallback" Requirement="NecessaryType" />
     </SkillGroupFilters>
@@ -105,6 +114,7 @@
     <RarityRange MinimumCount="0" MaximumCount="100" />
     <GuarantedSkill Value="SKILL-FCP_CHILD_UNICORN_GROW" />
     <GuarantedSkill Value="SKILL-FCP_CHILD_UNICORN_GROW_UP" />
+    <GuarantedSkill Value="SKILL-FCP_NATURAL_UNICORN" />
     <SkillGroupFilters>
       <SkillGroupSingleFilter Name="Fallback" Requirement="NecessaryType" />
     </SkillGroupFilters>
@@ -121,6 +131,7 @@
     <RarityRange MinimumCount="0" MaximumCount="100" />
     <GuarantedSkill Value="SKILL-FCP_CHILD_BASILISK_GROW" />
     <GuarantedSkill Value="SKILL-FCP_CHILD_BASILISK_GROW_UP" />
+    <GuarantedSkill Value="SKILL-FCP_NATURAL_BASILISK" />
     <SkillGroupFilters>
       <SkillGroupSingleFilter Name="Fallback" Requirement="NecessaryType" />
     </SkillGroupFilters>
@@ -129,6 +140,7 @@
     <RarityRange MinimumCount="0" MaximumCount="100" />
     <GuarantedSkill Value="SKILL-FCP_CHILD_WOLF_GROW" />
     <GuarantedSkill Value="SKILL-FCP_CHILD_WOLF_GROW_UP" />
+    <GuarantedSkill Value="SKILL-FCP_NATURAL_WOLF" />
     <SkillGroupFilters>
       <SkillGroupSingleFilter Name="Fallback" Requirement="NecessaryType" />
     </SkillGroupFilters>
@@ -138,6 +150,7 @@
     <GuarantedSkill Value="SKILL-FCP_YOUNG_GRIFFIN_ACTIVE" />
     <GuarantedSkill Value="SKILL-FCP_YOUNG_GRIFFIN_AWAKENING" />
     <GuarantedSkill Value="SKILL-FCP_YOUNG_GRIFFIN_GROW_UP" />
+    <GuarantedSkill Value="SKILL-FCP_NATURAL_GRIFFIN" />
     <SkillGroupFilters>
       <SkillGroupSingleFilter Name="Fallback" Requirement="NecessaryType" />
     </SkillGroupFilters>
@@ -147,6 +160,7 @@
     <GuarantedSkill Value="SKILL-FCP_YOUNG_KIRIN_ACTIVE" />
     <GuarantedSkill Value="SKILL-FCP_YOUNG_KIRIN_AWAKENING" />
     <GuarantedSkill Value="SKILL-FCP_YOUNG_KIRIN_GROW_UP" />
+    <GuarantedSkill Value="SKILL-FCP_NATURAL_KIRIN" />
     <SkillGroupFilters>
       <SkillGroupSingleFilter Name="Fallback" Requirement="NecessaryType" />
     </SkillGroupFilters>
@@ -165,6 +179,7 @@
     <GuarantedSkill Value="SKILL-FCP_YOUNG_PHOENIX_ACTIVE" />
     <GuarantedSkill Value="SKILL-FCP_YOUNG_PHOENIX_AWAKENING" />
     <GuarantedSkill Value="SKILL-FCP_YOUNG_PHOENIX_GROW_UP" />
+    <GuarantedSkill Value="SKILL-FCP_NATURAL_PHOENIX" />
     <SkillGroupFilters>
       <SkillGroupSingleFilter Name="Fallback" Requirement="NecessaryType" />
     </SkillGroupFilters>
@@ -174,6 +189,7 @@
     <GuarantedSkill Value="SKILL-FCP_YOUNG_UNICORN_ACTIVE" />
     <GuarantedSkill Value="SKILL-FCP_YOUNG_UNICORN_AWAKENING" />
     <GuarantedSkill Value="SKILL-FCP_YOUNG_UNICORN_GROW_UP" />
+    <GuarantedSkill Value="SKILL-FCP_NATURAL_UNICORN" />
     <SkillGroupFilters>
       <SkillGroupSingleFilter Name="Fallback" Requirement="NecessaryType" />
     </SkillGroupFilters>
@@ -192,6 +208,7 @@
     <GuarantedSkill Value="SKILL-FCP_YOUNG_BASILISK_ACTIVE" />
     <GuarantedSkill Value="SKILL-FCP_YOUNG_BASILISK_AWAKENING" />
     <GuarantedSkill Value="SKILL-FCP_YOUNG_BASILISK_GROW_UP" />
+    <GuarantedSkill Value="SKILL-FCP_NATURAL_BASILISK" />
     <SkillGroupFilters>
       <SkillGroupSingleFilter Name="Fallback" Requirement="NecessaryType" />
     </SkillGroupFilters>
@@ -201,6 +218,7 @@
     <GuarantedSkill Value="SKILL-FCP_YOUNG_WOLF_ACTIVE" />
     <GuarantedSkill Value="SKILL-FCP_YOUNG_WOLF_AWAKENING" />
     <GuarantedSkill Value="SKILL-FCP_YOUNG_WOLF_GROW_UP" />
+    <GuarantedSkill Value="SKILL-FCP_NATURAL_WOLF" />
     <SkillGroupFilters>
       <SkillGroupSingleFilter Name="Fallback" Requirement="NecessaryType" />
     </SkillGroupFilters>

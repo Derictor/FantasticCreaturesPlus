@@ -1,4 +1,4 @@
-﻿<DATABASE_DES_LOCALIZATION-NO_HSH>
+<DATABASE_DES_LOCALIZATION-NO_HSH>
   <LOC_LIBRARY-EN_FCP Language="English">
     <Entry Key="DES_FCP_CREATURE_GRIFFIN" Val="Nascido nos Picos da Montanha. Um grifo celestial das altas montanhas." />
     <Entry Key="DES_FCP_CREATURE_KIRIN" Val="Nascido na Floresta Antiga. Um kirin ancestral e sábio que habita a mata antiga." />
@@ -177,6 +177,18 @@
     <Entry Key="DES_FCP_ABILITY_YOUNG_ENT_AWAKENING" Val="Aumenta a saúde física máxima do ent jovem." />
     <Entry Key="DES_FCP_ABILITY_YOUNG_BASILISK_AWAKENING" Val="As escamas endurecem e aumentam a proteção física." />
     <Entry Key="DES_FCP_ABILITY_YOUNG_WOLF_AWAKENING" Val="Aumenta o alcance de movimento do lobo jovem." />
+    <Entry Key="DES_FCP_NATURAL_GRIFFIN" Val="Garras de Grifo" />
+    <Entry Key="DES_FCP_NATURAL_GRIFFIN_DES" Val="Ataque físico natural da linha de frente. O dano escala com Força. Alvos ao lado recebem metade do dano." />
+    <Entry Key="DES_FCP_NATURAL_KIRIN" Val="Chifre do Kirin" />
+    <Entry Key="DES_FCP_NATURAL_KIRIN_DES" Val="Ataque físico natural da linha de frente. O dano escala com Força." />
+    <Entry Key="DES_FCP_NATURAL_PHOENIX" Val="Bicada de Brasa" />
+    <Entry Key="DES_FCP_NATURAL_PHOENIX_DES" Val="Ataque físico natural da linha de frente. O dano escala com Misticismo." />
+    <Entry Key="DES_FCP_NATURAL_UNICORN" Val="Golpe do Chifre Lunar" />
+    <Entry Key="DES_FCP_NATURAL_UNICORN_DES" Val="Ataque físico natural da linha de frente. O dano escala com Força." />
+    <Entry Key="DES_FCP_NATURAL_BASILISK" Val="Mordida de Basilisco" />
+    <Entry Key="DES_FCP_NATURAL_BASILISK_DES" Val="Ataque físico natural da linha de frente. O dano escala com Força." />
+    <Entry Key="DES_FCP_NATURAL_WOLF" Val="Presas do Lobo Lunar" />
+    <Entry Key="DES_FCP_NATURAL_WOLF_DES" Val="Ataque físico natural da linha de frente. O dano escala com Força." />
   </LOC_LIBRARY-EN_FCP>
 </DATABASE_DES_LOCALIZATION-NO_HSH>
 

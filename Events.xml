@@ -1,4 +1,4 @@
-<MODULE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="FantasticCreaturesPlus" lastEventIndex="171" allowToUse="true" uniqueModuleID="-4830194">
+<MODULE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="FantasticCreaturesPlus" lastEventIndex="172" allowToUse="true" uniqueModuleID="-4830194">
   <Adventure name="Event_Find_Griffin" uniqueID="1" typeGeneric="false" typePerGroupGeneric="false" typeInterrupt="false" typeExpedition="false" typeVillage="false" difficulty="0" nodeIdMax="14" joinIsForced="false" joinType="AllAlly" joinRange="MovementArea">
     <nodes xsi:type="NodeStarting" ID="1" positionX="10" positionY="-10" width="347" height="661" image="Event_Encounter_Griffin">
       <outputs ownerID="1" targetID="2" fromX="334" fromY="-613" />
@@ -47,7 +47,7 @@
       <logic>
         <ModifierBlock>
           <LogicModifiers>
-            <scriptCallWithTag scriptName="FMO_FCP_RecruitWithCargo" parameter="1" tag="SUBRACE-FCP_GRIFFIN" />
+            <scriptCallWithTag scriptName="FMO_FCP_Recruit" parameter="1" tag="SUBRACE-FCP_GRIFFIN" />
           </LogicModifiers>
         </ModifierBlock>
       </logic>
@@ -75,7 +75,7 @@
       <logic>
         <ModifierBlock>
           <LogicModifiers>
-            <scriptCallWithTag scriptName="FMO_FCP_RecruitWithCargo" parameter="1" tag="SUBRACE-FCP_GRIFFIN" />
+            <scriptCallWithTag scriptName="FMO_FCP_Recruit" parameter="1" tag="SUBRACE-FCP_GRIFFIN" />
           </LogicModifiers>
         </ModifierBlock>
       </logic>
@@ -133,7 +133,7 @@
       <logic>
         <ModifierBlock>
           <LogicModifiers>
-            <scriptCallWithTag scriptName="FMO_FCP_RecruitWithCargo" parameter="1" tag="SUBRACE-FCP_KIRIN" />
+            <scriptCallWithTag scriptName="FMO_FCP_Recruit" parameter="1" tag="SUBRACE-FCP_KIRIN" />
           </LogicModifiers>
         </ModifierBlock>
       </logic>
@@ -161,7 +161,7 @@
       <logic>
         <ModifierBlock>
           <LogicModifiers>
-            <scriptCallWithTag scriptName="FMO_FCP_RecruitWithCargo" parameter="1" tag="SUBRACE-FCP_KIRIN" />
+            <scriptCallWithTag scriptName="FMO_FCP_Recruit" parameter="1" tag="SUBRACE-FCP_KIRIN" />
           </LogicModifiers>
         </ModifierBlock>
       </logic>
@@ -305,7 +305,7 @@
       <logic>
         <ModifierBlock>
           <LogicModifiers>
-            <scriptCallWithTag scriptName="FMO_FCP_RecruitWithCargo" parameter="1" tag="SUBRACE-FCP_PHOENIX" />
+            <scriptCallWithTag scriptName="FMO_FCP_Recruit" parameter="1" tag="SUBRACE-FCP_PHOENIX" />
           </LogicModifiers>
         </ModifierBlock>
       </logic>
@@ -333,7 +333,7 @@
       <logic>
         <ModifierBlock>
           <LogicModifiers>
-            <scriptCallWithTag scriptName="FMO_FCP_RecruitWithCargo" parameter="1" tag="SUBRACE-FCP_PHOENIX" />
+            <scriptCallWithTag scriptName="FMO_FCP_Recruit" parameter="1" tag="SUBRACE-FCP_PHOENIX" />
           </LogicModifiers>
         </ModifierBlock>
       </logic>
@@ -391,7 +391,7 @@
       <logic>
         <ModifierBlock>
           <LogicModifiers>
-            <scriptCallWithTag scriptName="FMO_FCP_RecruitWithCargo" parameter="1" tag="SUBRACE-FCP_UNICORN" />
+            <scriptCallWithTag scriptName="FMO_FCP_Recruit" parameter="1" tag="SUBRACE-FCP_UNICORN" />
           </LogicModifiers>
         </ModifierBlock>
       </logic>
@@ -419,7 +419,7 @@
       <logic>
         <ModifierBlock>
           <LogicModifiers>
-            <scriptCallWithTag scriptName="FMO_FCP_RecruitWithCargo" parameter="1" tag="SUBRACE-FCP_UNICORN" />
+            <scriptCallWithTag scriptName="FMO_FCP_Recruit" parameter="1" tag="SUBRACE-FCP_UNICORN" />
           </LogicModifiers>
         </ModifierBlock>
       </logic>
@@ -563,7 +563,7 @@
       <logic>
         <ModifierBlock>
           <LogicModifiers>
-            <scriptCallWithTag scriptName="FMO_FCP_RecruitWithCargo" parameter="1" tag="SUBRACE-FCP_BASILISK" />
+            <scriptCallWithTag scriptName="FMO_FCP_Recruit" parameter="1" tag="SUBRACE-FCP_BASILISK" />
           </LogicModifiers>
         </ModifierBlock>
       </logic>
@@ -591,7 +591,7 @@
       <logic>
         <ModifierBlock>
           <LogicModifiers>
-            <scriptCallWithTag scriptName="FMO_FCP_RecruitWithCargo" parameter="1" tag="SUBRACE-FCP_BASILISK" />
+            <scriptCallWithTag scriptName="FMO_FCP_Recruit" parameter="1" tag="SUBRACE-FCP_BASILISK" />
           </LogicModifiers>
         </ModifierBlock>
       </logic>
@@ -649,7 +649,7 @@
       <logic>
         <ModifierBlock>
           <LogicModifiers>
-            <scriptCallWithTag scriptName="FMO_FCP_RecruitWithCargo" parameter="1" tag="SUBRACE-FCP_WOLF" />
+            <scriptCallWithTag scriptName="FMO_FCP_Recruit" parameter="1" tag="SUBRACE-FCP_WOLF" />
           </LogicModifiers>
         </ModifierBlock>
       </logic>
@@ -677,7 +677,7 @@
       <logic>
         <ModifierBlock>
           <LogicModifiers>
-            <scriptCallWithTag scriptName="FMO_FCP_RecruitWithCargo" parameter="1" tag="SUBRACE-FCP_WOLF" />
+            <scriptCallWithTag scriptName="FMO_FCP_Recruit" parameter="1" tag="SUBRACE-FCP_WOLF" />
           </LogicModifiers>
         </ModifierBlock>
       </logic>
@@ -8529,6 +8529,20 @@
       </logic>
       <outputs ownerID="2" targetID="3" fromX="335" fromY="-580" name="Continuar" />Os traços das famílias aparecem entre os descendentes do grupo.</nodes>
     <nodes xsi:type="NodeAdventureEnd" ID="3" positionX="920" positionY="0" width="350" height="700" linkedEventUniqueID="0" />
+  </Adventure>
+  <Adventure name="Armas de volta à bagagem" uniqueID="172" allowOnce="false" typeGeneric="false" typePerGroupGeneric="true" typeInterrupt="false" typeExpedition="false" typeVillage="false" difficulty="0" nodeIdMax="3" joinIsForced="false" joinType="OnlyOwn" joinRange="SinglePosition">
+    <nodes xsi:type="NodeStarting" ID="1" positionX="10" positionY="-10" width="347" height="661">
+      <logic><FilterBlock><LogicResultAction>
+        <scriptCallWithTag scriptName="FRA_FCP_ArmedBeasts" />
+      </LogicResultAction></FilterBlock></logic>
+      <outputs ownerID="1" targetID="2" fromX="334" fromY="-613" />
+    </nodes>
+    <nodes xsi:type="NodeAdventure" ID="2" positionX="435" positionY="-10" width="350" height="660">
+      <logic><ModifierBlock><LogicModifiers>
+        <scriptCallWithTag scriptName="FMO_FCP_ReturnBeastWeapons" />
+      </LogicModifiers></ModifierBlock></logic>
+      <outputs ownerID="2" targetID="3" fromX="760" fromY="-647" name="Continuar." />As armas que as feras carregavam nas mãos voltam para o inventário da expedição.</nodes>
+    <nodes xsi:type="NodeAdventureEnd" ID="3" positionX="854" positionY="-10" width="350" height="530" linkedEventUniqueID="0" />
   </Adventure>
 </MODULE>
 
