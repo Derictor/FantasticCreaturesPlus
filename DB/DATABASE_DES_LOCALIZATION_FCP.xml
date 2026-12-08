@@ -189,6 +189,22 @@
     <Entry Key="DES_FCP_NATURAL_BASILISK_DES" Val="Ataque físico natural da linha de frente. O dano escala com Força." />
     <Entry Key="DES_FCP_NATURAL_WOLF" Val="Presas do Lobo Lunar" />
     <Entry Key="DES_FCP_NATURAL_WOLF_DES" Val="Ataque físico natural da linha de frente. O dano escala com Força." />
+    <Entry Key="DES_FCP_START_GRIFFIN" Val="Filhote de Grifo" />
+    <Entry Key="DES_FCP_START_GRIFFIN_DES" Val="Comece com um filhote de grifo na expedição. Custo inicial: 4 pontos; criatura jovem, com desenvolvimento posterior." />
+    <Entry Key="DES_FCP_START_KIRIN" Val="Filhote de Kirin" />
+    <Entry Key="DES_FCP_START_KIRIN_DES" Val="Comece com um filhote de kirin na expedição. Custo inicial: 3 pontos; criatura jovem, com desenvolvimento posterior." />
+    <Entry Key="DES_FCP_START_MERMAID" Val="Filhote de Sereia" />
+    <Entry Key="DES_FCP_START_MERMAID_DES" Val="Comece com um filhote de sereia na expedição. Custo inicial: 3 pontos; criatura jovem, com desenvolvimento posterior." />
+    <Entry Key="DES_FCP_START_PHOENIX" Val="Filhote de Fênix" />
+    <Entry Key="DES_FCP_START_PHOENIX_DES" Val="Comece com um filhote de fênix na expedição. Custo inicial: 4 pontos; criatura jovem, com desenvolvimento posterior." />
+    <Entry Key="DES_FCP_START_UNICORN" Val="Filhote de Unicórnio" />
+    <Entry Key="DES_FCP_START_UNICORN_DES" Val="Comece com um filhote de unicórnio na expedição. Custo inicial: 4 pontos; criatura jovem, com desenvolvimento posterior." />
+    <Entry Key="DES_FCP_START_ENT" Val="Filhote de Ent" />
+    <Entry Key="DES_FCP_START_ENT_DES" Val="Comece com um filhote de ent na expedição. Custo inicial: 3 pontos; criatura jovem, com desenvolvimento posterior." />
+    <Entry Key="DES_FCP_START_BASILISK" Val="Filhote de Basilisco" />
+    <Entry Key="DES_FCP_START_BASILISK_DES" Val="Comece com um filhote de basilisco na expedição. Custo inicial: 3 pontos; criatura jovem, com desenvolvimento posterior." />
+    <Entry Key="DES_FCP_START_WOLF" Val="Filhote de Lobo Lunar" />
+    <Entry Key="DES_FCP_START_WOLF_DES" Val="Comece com um filhote de lobo lunar na expedição. Custo inicial: 2 pontos; criatura jovem, com desenvolvimento posterior." />
   </LOC_LIBRARY-EN_FCP>
 </DATABASE_DES_LOCALIZATION-NO_HSH>
 

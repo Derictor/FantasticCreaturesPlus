@@ -2,8 +2,10 @@
 <ModInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="Criaturas Fantásticas Plus" Graphic="preview.jpg" Visibility="2" lastEventIndex="171">
   <SCRIPT>Scripts/Inheritance.cs</SCRIPT>
   <SCRIPT>Scripts/EncounterRewards.cs</SCRIPT>
+  <SCRIPT>Scripts/FCP_EncounterRarity.cs</SCRIPT>
   <SCRIPT>Scripts/FCP_BeastEquipment.cs</SCRIPT>
   <DB>DB/BeastAttacks.xml</DB>
+  <DB>DB/DATABASE_TRAIT_CARDS_FCP.xml</DB>
   <STORY_MODULE>Events.xml</STORY_MODULE>
   <LOCALIZATION>Localization/Events.txt</LOCALIZATION>
   <DB>DB/DATABASE_DES_NAMES_FCP.xml</DB>

@@ -21,3 +21,14 @@ Validar primeiro Lobo Lunar e Basilisco dentro de uma campanha de teste, em repo
 
 ## Prova de carregamento 08/12/2026
 - Teste de menu com o conjunto de mods ativo: sem erros após a correção da Forja Viva. Isso não prova Idle/Walk de qualquer espécie; a avaliação de Lobo Lunar e Basilisco continua pendente.
+
+
+## Balanceamento dos eventos e cartas iniciais — 2026-12-08
+### ANTES
+Os primeiros 16 encontros de criatura (oito adultos e oito filhotes) não possuíam filtro de raridade/turno no NodeStarting. Não havia cartas iniciais de criatura.
+### AGORA (candidato)
+- 16 encontros passaram a exigir turno mínimo por espécie; chance adicional de 10% (adultos) ou 17% (filhotes) quando a elegibilidade é avaliada. Os grupos ainda dependem da distribuição natural do mapa; o limite é início de elegibilidade, nunca garantia de chegada.
+- Oito cartas de início para filhotes, domínio individual e custos entre 2 e 4 pontos. Os adultos continuam na exploração.
+- Script novo: Scripts/FCP_EncounterRarity.cs. Cartas: DB/DATABASE_TRAIT_CARDS_FCP.xml. Localizações PT-BR nos DES_FCP_START_*.
+### DEPOIS
+Comprovar que encontros aparecem após o mínimo e continuam possíveis; checar que não se repetem infinitamente por recarregamento; testar as oito cartas no menu de cada deus, gravidez/crescimento e in-game com save descartável.

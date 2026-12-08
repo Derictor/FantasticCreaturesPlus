@@ -1,0 +1,42 @@
+<TRAIT_CARD_CARDS>
+  <TRAIT_CARD-FCP_START_GRIFFIN UnlockCost="12" UseCost="4">
+    <DescriptionInfo Name="DES_FCP_START_GRIFFIN" Description="DES_FCP_START_GRIFFIN_DES" IconName="FCPChildGriffin" />
+    <AddSubrace Value="SUBRACE-FCP_CHILD_GRIFFIN" />
+    <DomainType Value="TAG-DOMAIN_TURMOIL" />
+  </TRAIT_CARD-FCP_START_GRIFFIN>
+  <TRAIT_CARD-FCP_START_KIRIN UnlockCost="10" UseCost="3">
+    <DescriptionInfo Name="DES_FCP_START_KIRIN" Description="DES_FCP_START_KIRIN_DES" IconName="FCPChildKirin" />
+    <AddSubrace Value="SUBRACE-FCP_CHILD_KIRIN" />
+    <DomainType Value="TAG-DOMAIN_INTELLECT" />
+  </TRAIT_CARD-FCP_START_KIRIN>
+  <TRAIT_CARD-FCP_START_MERMAID UnlockCost="9" UseCost="3">
+    <DescriptionInfo Name="DES_FCP_START_MERMAID" Description="DES_FCP_START_MERMAID_DES" IconName="FCPChildMermaid" />
+    <AddSubrace Value="SUBRACE-FCP_CHILD_MERMAID" />
+    <DomainType Value="TAG-DOMAIN_HARMONY" />
+  </TRAIT_CARD-FCP_START_MERMAID>
+  <TRAIT_CARD-FCP_START_PHOENIX UnlockCost="16" UseCost="4">
+    <DescriptionInfo Name="DES_FCP_START_PHOENIX" Description="DES_FCP_START_PHOENIX_DES" IconName="FCPChildPhoenix" />
+    <AddSubrace Value="SUBRACE-FCP_CHILD_PHOENIX" />
+    <DomainType Value="TAG-DOMAIN_LIGHT" />
+  </TRAIT_CARD-FCP_START_PHOENIX>
+  <TRAIT_CARD-FCP_START_UNICORN UnlockCost="13" UseCost="4">
+    <DescriptionInfo Name="DES_FCP_START_UNICORN" Description="DES_FCP_START_UNICORN_DES" IconName="FCPChildUnicorn" />
+    <AddSubrace Value="SUBRACE-FCP_CHILD_UNICORN" />
+    <DomainType Value="TAG-DOMAIN_HARMONY" />
+  </TRAIT_CARD-FCP_START_UNICORN>
+  <TRAIT_CARD-FCP_START_ENT UnlockCost="9" UseCost="3">
+    <DescriptionInfo Name="DES_FCP_START_ENT" Description="DES_FCP_START_ENT_DES" IconName="FCPChildEnt" />
+    <AddSubrace Value="SUBRACE-FCP_CHILD_ENT" />
+    <DomainType Value="TAG-DOMAIN_NATURE" />
+  </TRAIT_CARD-FCP_START_ENT>
+  <TRAIT_CARD-FCP_START_BASILISK UnlockCost="10" UseCost="3">
+    <DescriptionInfo Name="DES_FCP_START_BASILISK" Description="DES_FCP_START_BASILISK_DES" IconName="FCPChildBasilisk" />
+    <AddSubrace Value="SUBRACE-FCP_CHILD_BASILISK" />
+    <DomainType Value="TAG-DOMAIN_NATURE" />
+  </TRAIT_CARD-FCP_START_BASILISK>
+  <TRAIT_CARD-FCP_START_WOLF UnlockCost="6" UseCost="2">
+    <DescriptionInfo Name="DES_FCP_START_WOLF" Description="DES_FCP_START_WOLF_DES" IconName="FCPChildWolf" />
+    <AddSubrace Value="SUBRACE-FCP_CHILD_WOLF" />
+    <DomainType Value="TAG-DOMAIN_NATURE" />
+  </TRAIT_CARD-FCP_START_WOLF>
+</TRAIT_CARD_CARDS>
