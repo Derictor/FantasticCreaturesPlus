@@ -18,3 +18,6 @@ Validar primeiro Lobo Lunar e Basilisco dentro de uma campanha de teste, em repo
 - Alterações de mapa 3D = repouso, movimento e reações; habilidades/som de combate = interface de cartas.
 - Publicar mudanças em branches experimentais primeiro, nunca afirmar integração in-game sem teste real.
 - Encerrar Thea 2 após os testes, deixando o executável fechado.
+
+## Prova de carregamento 08/12/2026
+- Teste de menu com o conjunto de mods ativo: sem erros após a correção da Forja Viva. Isso não prova Idle/Walk de qualquer espécie; a avaliação de Lobo Lunar e Basilisco continua pendente.
