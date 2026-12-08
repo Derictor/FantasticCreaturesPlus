@@ -32,3 +32,10 @@ Os primeiros 16 encontros de criatura (oito adultos e oito filhotes) não possu�
 - Script novo: Scripts/FCP_EncounterRarity.cs. Cartas: DB/DATABASE_TRAIT_CARDS_FCP.xml. Localizações PT-BR nos DES_FCP_START_*.
 ### DEPOIS
 Comprovar que encontros aparecem após o mínimo e continuam possíveis; checar que não se repetem infinitamente por recarregamento; testar as oito cartas no menu de cada deus, gravidez/crescimento e in-game com save descartável.
+
+
+### Revisão das cartas originais na tela de seleção (08/12/2026)
+- Encontradas 16 cartas originais em DB/TraitCards.xml, inclusive filhotes de custo 1; corrigidas todas elas, com nome PT-BR, ilustração própria, domínios específicos e custos entre 2 e 6.
+- Removidas oito cartas criadas em duplicidade, incluindo a declaração extra no info.txt e chaves DES redundantes.
+- UnlockCost dos quatro personagens principais ajustado para 1 a 2, considerando o saldo de 2 God Points observado.
+- Próxima verificação: mostrar na UI e testar escolhas sem criar save.

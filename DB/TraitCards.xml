@@ -1,81 +1,81 @@
 ﻿<TRAIT_CARD_CARDS>
-  <TRAIT_CARD-FCP_ADD_WOLF UnlockCost="0" UseCost="1">
-    <DescriptionInfo Name="Add Character - Lunar Wolf" Description="DES_FCP_CARD_ADD_WOLF" IconName="DomainNature" />
+  <TRAIT_CARD-FCP_ADD_WOLF UnlockCost="2" UseCost="4">
+    <DescriptionInfo Name="Adicionar: Lobo Lunar" Description="DES_FCP_CARD_ADD_WOLF" IconName="FCPWolf" />
     <AddSubrace Value="SUBRACE-FCP_WOLF" />
     <DomainType Value="TAG-DOMAIN_NATURE" />
   </TRAIT_CARD-FCP_ADD_WOLF>
-  <TRAIT_CARD-FCP_ADD_GRIFFIN UnlockCost="0" UseCost="2">
-    <DescriptionInfo Name="Add Character - Griffin Celestial" Description="DES_FCP_CARD_ADD_GRIFFIN" IconName="DomainNature" />
+  <TRAIT_CARD-FCP_ADD_GRIFFIN UnlockCost="6" UseCost="5">
+    <DescriptionInfo Name="Adicionar: Grifo Celestial" Description="DES_FCP_CARD_ADD_GRIFFIN" IconName="FCPGriffin" />
     <AddSubrace Value="SUBRACE-FCP_GRIFFIN" />
-    <DomainType Value="TAG-DOMAIN_NATURE" />
+    <DomainType Value="TAG-DOMAIN_TURMOIL" />
   </TRAIT_CARD-FCP_ADD_GRIFFIN>
-  <TRAIT_CARD-FCP_ADD_KIRIN UnlockCost="3" UseCost="2">
-    <DescriptionInfo Name="Add Character - Kirin Ancient" Description="DES_FCP_CARD_ADD_KIRIN" IconName="DomainNature" />
+  <TRAIT_CARD-FCP_ADD_KIRIN UnlockCost="4" UseCost="5">
+    <DescriptionInfo Name="Adicionar: Kirin Ancestral" Description="DES_FCP_CARD_ADD_KIRIN" IconName="FCPKirin" />
     <AddSubrace Value="SUBRACE-FCP_KIRIN" />
-    <DomainType Value="TAG-DOMAIN_NATURE" />
+    <DomainType Value="TAG-DOMAIN_INTELLECT" />
   </TRAIT_CARD-FCP_ADD_KIRIN>
-  <TRAIT_CARD-FCP_ADD_MERMAID UnlockCost="3" UseCost="2">
-    <DescriptionInfo Name="Add Character - Abyssal Mermaid" Description="DES_FCP_CARD_ADD_MERMAID" IconName="DomainMagic" />
+  <TRAIT_CARD-FCP_ADD_MERMAID UnlockCost="3" UseCost="4">
+    <DescriptionInfo Name="Adicionar: Sereia Abissal" Description="DES_FCP_CARD_ADD_MERMAID" IconName="FCPMermaid" />
     <AddSubrace Value="SUBRACE-FCP_MERMAID" />
-    <DomainType Value="TAG-DOMAIN_MAGIC" />
+    <DomainType Value="TAG-DOMAIN_HARMONY" />
   </TRAIT_CARD-FCP_ADD_MERMAID>
-  <TRAIT_CARD-FCP_ADD_PHOENIX UnlockCost="3" UseCost="2">
-    <DescriptionInfo Name="Add Character - Ember Phoenix" Description="DES_FCP_CARD_ADD_PHOENIX" IconName="DomainMagic" />
+  <TRAIT_CARD-FCP_ADD_PHOENIX UnlockCost="8" UseCost="6">
+    <DescriptionInfo Name="Adicionar: Fênix das Brasas" Description="DES_FCP_CARD_ADD_PHOENIX" IconName="FCPPhoenix" />
     <AddSubrace Value="SUBRACE-FCP_PHOENIX" />
-    <DomainType Value="TAG-DOMAIN_MAGIC" />
+    <DomainType Value="TAG-DOMAIN_LIGHT" />
   </TRAIT_CARD-FCP_ADD_PHOENIX>
-  <TRAIT_CARD-FCP_ADD_UNICORN UnlockCost="3" UseCost="2">
-    <DescriptionInfo Name="Add Character - Lunar Unicorn" Description="DES_FCP_CARD_ADD_UNICORN" IconName="DomainNature" />
+  <TRAIT_CARD-FCP_ADD_UNICORN UnlockCost="4" UseCost="5">
+    <DescriptionInfo Name="Adicionar: Unicórnio Lunar" Description="DES_FCP_CARD_ADD_UNICORN" IconName="FCPUnicorn" />
     <AddSubrace Value="SUBRACE-FCP_UNICORN" />
-    <DomainType Value="TAG-DOMAIN_NATURE" />
+    <DomainType Value="TAG-DOMAIN_HARMONY" />
   </TRAIT_CARD-FCP_ADD_UNICORN>
-  <TRAIT_CARD-FCP_ADD_ENT UnlockCost="5" UseCost="3">
-    <DescriptionInfo Name="Add Character - Ancient Ent" Description="DES_FCP_CARD_ADD_ENT" IconName="DomainNature" />
+  <TRAIT_CARD-FCP_ADD_ENT UnlockCost="4" UseCost="5">
+    <DescriptionInfo Name="Adicionar: Ent Ancestral" Description="DES_FCP_CARD_ADD_ENT" IconName="FCPEnt" />
     <AddSubrace Value="SUBRACE-FCP_ENT" />
     <DomainType Value="TAG-DOMAIN_NATURE" />
   </TRAIT_CARD-FCP_ADD_ENT>
-  <TRAIT_CARD-FCP_ADD_BASILISK UnlockCost="3" UseCost="2">
-    <DescriptionInfo Name="Add Character - Basilisk" Description="DES_FCP_CARD_ADD_BASILISK" IconName="DomainNeutral" />
+  <TRAIT_CARD-FCP_ADD_BASILISK UnlockCost="5" UseCost="5">
+    <DescriptionInfo Name="Adicionar: Basilisco" Description="DES_FCP_CARD_ADD_BASILISK" IconName="FCPBasilisk" />
     <AddSubrace Value="SUBRACE-FCP_BASILISK" />
-    <DomainType Value="TAG-DOMAIN_NEUTRAL" />
+    <DomainType Value="TAG-DOMAIN_NATURE" />
   </TRAIT_CARD-FCP_ADD_BASILISK>
-  <TRAIT_CARD-FCP_ADD_CHILD_GRIFFIN UnlockCost="0" UseCost="1">
-    <DescriptionInfo Name="Add Character - Griffin Chick" Description="DES_FCP_CARD_ADD_CHILD_GRIFFIN" IconName="DomainNature" />
+  <TRAIT_CARD-FCP_ADD_CHILD_GRIFFIN UnlockCost="1" UseCost="3">
+    <DescriptionInfo Name="Adicionar: Filhote de Grifo" Description="DES_FCP_CARD_ADD_CHILD_GRIFFIN" IconName="FCPChildGriffin" />
     <AddSubrace Value="SUBRACE-FCP_CHILD_GRIFFIN" />
-    <DomainType Value="TAG-DOMAIN_NATURE" />
+    <DomainType Value="TAG-DOMAIN_TURMOIL" />
   </TRAIT_CARD-FCP_ADD_CHILD_GRIFFIN>
-  <TRAIT_CARD-FCP_ADD_CHILD_KIRIN UnlockCost="0" UseCost="1">
-    <DescriptionInfo Name="Add Character - Kirin Foal" Description="DES_FCP_CARD_ADD_CHILD_KIRIN" IconName="DomainNature" />
+  <TRAIT_CARD-FCP_ADD_CHILD_KIRIN UnlockCost="1" UseCost="3">
+    <DescriptionInfo Name="Adicionar: Filhote de Kirin" Description="DES_FCP_CARD_ADD_CHILD_KIRIN" IconName="FCPChildKirin" />
     <AddSubrace Value="SUBRACE-FCP_CHILD_KIRIN" />
-    <DomainType Value="TAG-DOMAIN_NATURE" />
+    <DomainType Value="TAG-DOMAIN_INTELLECT" />
   </TRAIT_CARD-FCP_ADD_CHILD_KIRIN>
-  <TRAIT_CARD-FCP_ADD_CHILD_MERMAID UnlockCost="0" UseCost="1">
-    <DescriptionInfo Name="Add Character - Mermaid Spawn" Description="DES_FCP_CARD_ADD_CHILD_MERMAID" IconName="DomainMagic" />
+  <TRAIT_CARD-FCP_ADD_CHILD_MERMAID UnlockCost="0" UseCost="2">
+    <DescriptionInfo Name="Adicionar: Filhote de Sereia" Description="DES_FCP_CARD_ADD_CHILD_MERMAID" IconName="FCPChildMermaid" />
     <AddSubrace Value="SUBRACE-FCP_CHILD_MERMAID" />
-    <DomainType Value="TAG-DOMAIN_MAGIC" />
+    <DomainType Value="TAG-DOMAIN_HARMONY" />
   </TRAIT_CARD-FCP_ADD_CHILD_MERMAID>
-  <TRAIT_CARD-FCP_ADD_CHILD_PHOENIX UnlockCost="0" UseCost="1">
-    <DescriptionInfo Name="Add Character - Phoenix Hatchling" Description="DES_FCP_CARD_ADD_CHILD_PHOENIX" IconName="DomainMagic" />
+  <TRAIT_CARD-FCP_ADD_CHILD_PHOENIX UnlockCost="2" UseCost="3">
+    <DescriptionInfo Name="Adicionar: Filhote de Fênix" Description="DES_FCP_CARD_ADD_CHILD_PHOENIX" IconName="FCPChildPhoenix" />
     <AddSubrace Value="SUBRACE-FCP_CHILD_PHOENIX" />
-    <DomainType Value="TAG-DOMAIN_MAGIC" />
+    <DomainType Value="TAG-DOMAIN_LIGHT" />
   </TRAIT_CARD-FCP_ADD_CHILD_PHOENIX>
-  <TRAIT_CARD-FCP_ADD_CHILD_UNICORN UnlockCost="0" UseCost="1">
-    <DescriptionInfo Name="Add Character - Unicorn Foal" Description="DES_FCP_CARD_ADD_CHILD_UNICORN" IconName="DomainNature" />
+  <TRAIT_CARD-FCP_ADD_CHILD_UNICORN UnlockCost="1" UseCost="3">
+    <DescriptionInfo Name="Adicionar: Filhote de Unicórnio" Description="DES_FCP_CARD_ADD_CHILD_UNICORN" IconName="FCPChildUnicorn" />
     <AddSubrace Value="SUBRACE-FCP_CHILD_UNICORN" />
-    <DomainType Value="TAG-DOMAIN_NATURE" />
+    <DomainType Value="TAG-DOMAIN_HARMONY" />
   </TRAIT_CARD-FCP_ADD_CHILD_UNICORN>
-  <TRAIT_CARD-FCP_ADD_CHILD_ENT UnlockCost="0" UseCost="1">
-    <DescriptionInfo Name="Add Character - Ent Sapling" Description="DES_FCP_CARD_ADD_CHILD_ENT" IconName="DomainNature" />
+  <TRAIT_CARD-FCP_ADD_CHILD_ENT UnlockCost="0" UseCost="2">
+    <DescriptionInfo Name="Adicionar: Filhote de Ent" Description="DES_FCP_CARD_ADD_CHILD_ENT" IconName="FCPChildEnt" />
     <AddSubrace Value="SUBRACE-FCP_CHILD_ENT" />
     <DomainType Value="TAG-DOMAIN_NATURE" />
   </TRAIT_CARD-FCP_ADD_CHILD_ENT>
-  <TRAIT_CARD-FCP_ADD_CHILD_BASILISK UnlockCost="0" UseCost="1">
-    <DescriptionInfo Name="Add Character - Basilisk Hatchling" Description="DES_FCP_CARD_ADD_CHILD_BASILISK" IconName="DomainNeutral" />
+  <TRAIT_CARD-FCP_ADD_CHILD_BASILISK UnlockCost="1" UseCost="3">
+    <DescriptionInfo Name="Adicionar: Filhote de Basilisco" Description="DES_FCP_CARD_ADD_CHILD_BASILISK" IconName="FCPChildBasilisk" />
     <AddSubrace Value="SUBRACE-FCP_CHILD_BASILISK" />
-    <DomainType Value="TAG-DOMAIN_NEUTRAL" />
+    <DomainType Value="TAG-DOMAIN_NATURE" />
   </TRAIT_CARD-FCP_ADD_CHILD_BASILISK>
-  <TRAIT_CARD-FCP_ADD_CHILD_WOLF UnlockCost="0" UseCost="1">
-    <DescriptionInfo Name="Add Character - Wolf Pup" Description="DES_FCP_CARD_ADD_CHILD_WOLF" IconName="DomainNature" />
+  <TRAIT_CARD-FCP_ADD_CHILD_WOLF UnlockCost="0" UseCost="2">
+    <DescriptionInfo Name="Adicionar: Filhote de Lobo Lunar" Description="DES_FCP_CARD_ADD_CHILD_WOLF" IconName="FCPChildWolf" />
     <AddSubrace Value="SUBRACE-FCP_CHILD_WOLF" />
     <DomainType Value="TAG-DOMAIN_NATURE" />
   </TRAIT_CARD-FCP_ADD_CHILD_WOLF>
