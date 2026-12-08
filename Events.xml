@@ -1641,6 +1641,7 @@
   </Adventure>
   <Adventure name="Event_Find_Young_Griffin" uniqueID="25" typeGeneric="false" typePerGroupGeneric="false" typeInterrupt="false" typeExpedition="false" typeVillage="false" difficulty="0" nodeIdMax="12" joinIsForced="false" joinType="AllAlly" joinRange="MovementArea">
     <nodes xsi:type="NodeStarting" ID="1" positionX="10" positionY="-10" width="347" height="661" image="Event_Encounter_Young_Griffin">
+      <logic><FilterBlock><LogicResultAction><scriptCallWithTag scriptName="FRA_TurnAboveOrEqualValue" parameter="24" /></LogicResultAction><LogicResultAction><scriptCallWithTag scriptName="FRA_FCP_RareAdult" /></LogicResultAction></FilterBlock></logic>
       <outputs ownerID="1" targetID="2" fromX="334" fromY="-613" />
     </nodes>
     <nodes xsi:type="NodeAdventure" ID="2" positionX="960" positionY="0" width="350" height="805">
@@ -1716,6 +1717,7 @@
 
   <Adventure name="Event_Find_Young_Kirin" uniqueID="26" typeGeneric="false" typePerGroupGeneric="false" typeInterrupt="false" typeExpedition="false" typeVillage="false" difficulty="0" nodeIdMax="12" joinIsForced="false" joinType="AllAlly" joinRange="MovementArea">
     <nodes xsi:type="NodeStarting" ID="1" positionX="10" positionY="-10" width="347" height="661" image="Event_Encounter_Young_Kirin">
+      <logic><FilterBlock><LogicResultAction><scriptCallWithTag scriptName="FRA_TurnAboveOrEqualValue" parameter="25" /></LogicResultAction><LogicResultAction><scriptCallWithTag scriptName="FRA_FCP_RareAdult" /></LogicResultAction></FilterBlock></logic>
       <outputs ownerID="1" targetID="2" fromX="334" fromY="-613" />
     </nodes>
     <nodes xsi:type="NodeAdventure" ID="2" positionX="960" positionY="0" width="350" height="805">
@@ -1791,6 +1793,7 @@
 
   <Adventure name="Event_Find_Young_Mermaid" uniqueID="27" typeGeneric="false" typePerGroupGeneric="false" typeInterrupt="false" typeExpedition="false" typeVillage="false" difficulty="0" nodeIdMax="12" joinIsForced="false" joinType="AllAlly" joinRange="MovementArea">
     <nodes xsi:type="NodeStarting" ID="1" positionX="10" positionY="-10" width="347" height="661" image="Event_Encounter_Young_Mermaid">
+      <logic><FilterBlock><LogicResultAction><scriptCallWithTag scriptName="FRA_TurnAboveOrEqualValue" parameter="22" /></LogicResultAction><LogicResultAction><scriptCallWithTag scriptName="FRA_FCP_RareAdult" /></LogicResultAction></FilterBlock></logic>
       <outputs ownerID="1" targetID="2" fromX="334" fromY="-613" />
     </nodes>
     <nodes xsi:type="NodeAdventure" ID="2" positionX="960" positionY="0" width="350" height="805">
@@ -1866,6 +1869,7 @@
 
   <Adventure name="Event_Find_Young_Phoenix" uniqueID="28" typeGeneric="false" typePerGroupGeneric="false" typeInterrupt="false" typeExpedition="false" typeVillage="false" difficulty="0" nodeIdMax="12" joinIsForced="false" joinType="AllAlly" joinRange="MovementArea">
     <nodes xsi:type="NodeStarting" ID="1" positionX="10" positionY="-10" width="347" height="661" image="Event_Encounter_Young_Phoenix">
+      <logic><FilterBlock><LogicResultAction><scriptCallWithTag scriptName="FRA_TurnAboveOrEqualValue" parameter="29" /></LogicResultAction><LogicResultAction><scriptCallWithTag scriptName="FRA_FCP_RareAdult" /></LogicResultAction></FilterBlock></logic>
       <outputs ownerID="1" targetID="2" fromX="334" fromY="-613" />
     </nodes>
     <nodes xsi:type="NodeAdventure" ID="2" positionX="960" positionY="0" width="350" height="805">
@@ -1941,6 +1945,7 @@
 
   <Adventure name="Event_Find_Young_Unicorn" uniqueID="29" typeGeneric="false" typePerGroupGeneric="false" typeInterrupt="false" typeExpedition="false" typeVillage="false" difficulty="0" nodeIdMax="12" joinIsForced="false" joinType="AllAlly" joinRange="MovementArea">
     <nodes xsi:type="NodeStarting" ID="1" positionX="10" positionY="-10" width="347" height="661" image="Event_Encounter_Young_Unicorn">
+      <logic><FilterBlock><LogicResultAction><scriptCallWithTag scriptName="FRA_TurnAboveOrEqualValue" parameter="24" /></LogicResultAction><LogicResultAction><scriptCallWithTag scriptName="FRA_FCP_RareAdult" /></LogicResultAction></FilterBlock></logic>
       <outputs ownerID="1" targetID="2" fromX="334" fromY="-613" />
     </nodes>
     <nodes xsi:type="NodeAdventure" ID="2" positionX="960" positionY="0" width="350" height="805">
@@ -2016,6 +2021,7 @@
 
   <Adventure name="Event_Find_Young_Ent" uniqueID="30" typeGeneric="false" typePerGroupGeneric="false" typeInterrupt="false" typeExpedition="false" typeVillage="false" difficulty="0" nodeIdMax="12" joinIsForced="false" joinType="AllAlly" joinRange="MovementArea">
     <nodes xsi:type="NodeStarting" ID="1" positionX="10" positionY="-10" width="347" height="661" image="Event_Encounter_Young_Ent">
+      <logic><FilterBlock><LogicResultAction><scriptCallWithTag scriptName="FRA_TurnAboveOrEqualValue" parameter="21" /></LogicResultAction><LogicResultAction><scriptCallWithTag scriptName="FRA_FCP_RareAdult" /></LogicResultAction></FilterBlock></logic>
       <outputs ownerID="1" targetID="2" fromX="334" fromY="-613" />
     </nodes>
     <nodes xsi:type="NodeAdventure" ID="2" positionX="960" positionY="0" width="350" height="805">
@@ -2091,6 +2097,7 @@
 
   <Adventure name="Event_Find_Young_Basilisk" uniqueID="31" typeGeneric="false" typePerGroupGeneric="false" typeInterrupt="false" typeExpedition="false" typeVillage="false" difficulty="0" nodeIdMax="12" joinIsForced="false" joinType="AllAlly" joinRange="MovementArea">
     <nodes xsi:type="NodeStarting" ID="1" positionX="10" positionY="-10" width="347" height="661" image="Event_Encounter_Young_Basilisk">
+      <logic><FilterBlock><LogicResultAction><scriptCallWithTag scriptName="FRA_TurnAboveOrEqualValue" parameter="23" /></LogicResultAction><LogicResultAction><scriptCallWithTag scriptName="FRA_FCP_RareAdult" /></LogicResultAction></FilterBlock></logic>
       <outputs ownerID="1" targetID="2" fromX="334" fromY="-613" />
     </nodes>
     <nodes xsi:type="NodeAdventure" ID="2" positionX="960" positionY="0" width="350" height="805">
@@ -2166,6 +2173,7 @@
 
   <Adventure name="Event_Find_Young_Wolf" uniqueID="32" typeGeneric="false" typePerGroupGeneric="false" typeInterrupt="false" typeExpedition="false" typeVillage="false" difficulty="0" nodeIdMax="12" joinIsForced="false" joinType="AllAlly" joinRange="MovementArea">
     <nodes xsi:type="NodeStarting" ID="1" positionX="10" positionY="-10" width="347" height="661" image="Event_Encounter_Young_Wolf">
+      <logic><FilterBlock><LogicResultAction><scriptCallWithTag scriptName="FRA_TurnAboveOrEqualValue" parameter="20" /></LogicResultAction><LogicResultAction><scriptCallWithTag scriptName="FRA_FCP_RareAdult" /></LogicResultAction></FilterBlock></logic>
       <outputs ownerID="1" targetID="2" fromX="334" fromY="-613" />
     </nodes>
     <nodes xsi:type="NodeAdventure" ID="2" positionX="960" positionY="0" width="350" height="805">
