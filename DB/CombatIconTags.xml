@@ -1,0 +1,26 @@
+<TAGS>
+  <TAG-FCP_TRIGGER_NATURAL_GRIFFIN Visible="FALSE">
+    <DescriptionInfo Name="Garras do Grifo" Description="Garras do Grifo — identidade visual do ataque natural" IconName="FCPSignatureGriffin" />
+    <TagType Value="CharacterType" />
+  </TAG-FCP_TRIGGER_NATURAL_GRIFFIN>
+  <TAG-FCP_TRIGGER_NATURAL_KIRIN Visible="FALSE">
+    <DescriptionInfo Name="Investida do Kirin" Description="Investida do Kirin — identidade visual do ataque natural" IconName="FCPSignatureKirin" />
+    <TagType Value="CharacterType" />
+  </TAG-FCP_TRIGGER_NATURAL_KIRIN>
+  <TAG-FCP_TRIGGER_NATURAL_PHOENIX Visible="FALSE">
+    <DescriptionInfo Name="Golpe da Fênix" Description="Golpe da Fênix — identidade visual do ataque natural" IconName="FCPSignaturePhoenix" />
+    <TagType Value="CharacterType" />
+  </TAG-FCP_TRIGGER_NATURAL_PHOENIX>
+  <TAG-FCP_TRIGGER_NATURAL_UNICORN Visible="FALSE">
+    <DescriptionInfo Name="Golpe do Unicórnio" Description="Golpe do Unicórnio — identidade visual do ataque natural" IconName="FCPSignatureUnicorn" />
+    <TagType Value="CharacterType" />
+  </TAG-FCP_TRIGGER_NATURAL_UNICORN>
+  <TAG-FCP_TRIGGER_NATURAL_BASILISK Visible="FALSE">
+    <DescriptionInfo Name="Mordida do Basilisco" Description="Mordida do Basilisco — identidade visual do ataque natural" IconName="FCPSignatureBasilisk" />
+    <TagType Value="CharacterType" />
+  </TAG-FCP_TRIGGER_NATURAL_BASILISK>
+  <TAG-FCP_TRIGGER_NATURAL_WOLF Visible="FALSE">
+    <DescriptionInfo Name="Mordida do Lobo Lunar" Description="Mordida do Lobo Lunar — identidade visual do ataque natural" IconName="FCPSignatureWolf" />
+    <TagType Value="CharacterType" />
+  </TAG-FCP_TRIGGER_NATURAL_WOLF>
+</TAGS>

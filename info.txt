@@ -4,6 +4,7 @@
   <SCRIPT>Scripts/EncounterRewards.cs</SCRIPT>
   <SCRIPT>Scripts/FCP_EncounterRarity.cs</SCRIPT>
   <SCRIPT>Scripts/FCP_BeastEquipment.cs</SCRIPT>
+  <DB>DB/CombatIconTags.xml</DB>
   <DB>DB/BeastAttacks.xml</DB>
   <STORY_MODULE>Events.xml</STORY_MODULE>
   <LOCALIZATION>Localization/Events.txt</LOCALIZATION>
