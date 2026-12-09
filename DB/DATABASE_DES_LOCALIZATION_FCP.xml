@@ -189,6 +189,10 @@
     <Entry Key="DES_FCP_NATURAL_BASILISK_DES" Val="Ataque físico natural da linha de frente. O dano escala com Força." />
     <Entry Key="DES_FCP_NATURAL_WOLF" Val="Presas do Lobo Lunar" />
     <Entry Key="DES_FCP_NATURAL_WOLF_DES" Val="Ataque físico natural da linha de frente. O dano escala com Força." />
+    <Entry Key="DES_FCP_NATURAL_MERMAID" Val="Golpe de Cauda" />
+    <Entry Key="DES_FCP_NATURAL_MERMAID_DES" Val="Ataque natural fisico de primeira linha. A cauda da sereia golpeia com a forca da mare; escala com Misticismo." />
+    <Entry Key="DES_FCP_NATURAL_ENT" Val="Golpe de Galho" />
+    <Entry Key="DES_FCP_NATURAL_ENT_DES" Val="Ataque fisico natural de primeira linha. O ent golpeia com seu galho; escala com Forca." />
   </LOC_LIBRARY-EN_FCP>
 </DATABASE_DES_LOCALIZATION-NO_HSH>
 

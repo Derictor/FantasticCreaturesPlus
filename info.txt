@@ -253,6 +253,8 @@ CRESCIMENTO E HABILIDADES
 DESCENDÊNCIA
 - 64 combinações de mestiços entre criaturas míticas e oito linhagens de Thea.
 - Pares adultos podem ter filhos. Linhagens diferentes transmitem vantagens e desvantagens à descendência.
+  <IMAGE Name="FCPNaturalMermaid" Path="Images/Icons/Skills/natural_mermaid_tail.png" MemoryStorage="true" TagMode="false" EventImage="false" />
+  <IMAGE Name="FCPNaturalEnt" Path="Images/Icons/Skills/natural_ent_branch.png" MemoryStorage="true" TagMode="false" EventImage="false" />
 </ModInfo>
 
 

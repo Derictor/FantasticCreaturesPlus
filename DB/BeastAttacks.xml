@@ -192,4 +192,68 @@
       <MainAtt Amount="1.25" Tag="TAG-STRENGTH" />
     </SubskillAttributesOnLevel>
   </SUBSKILL-FCP_NATURAL_WOLF>
+  <SUBSKILL-FCP_NATURAL_MERMAID Delay="5.5" Animation="Slash1" Sound="SubskillConceptDefaultMelee">
+    <DescriptionInfo Name="DES_FCP_NATURAL_MERMAID" Description="DES_FCP_NATURAL_MERMAID_DES" IconName="FCPNaturalMermaid" />
+    <ShortInfo TriggerIcon="TAG-TRIGGER_DO_ATTACK_MELEE" DamageIcon="TAG-DAMAGE_NORMAL" TargetIcon="TAG-TARGET_SINGLE_MELEE_ENEMY" AttackInfo="{SCRIPT:SI_Damage}" />
+    <Trigger Priority="1" RequiredToBeInFrontline="TRUE" RequiredToBeInBackline="FALSE">
+      <TriggerGroup Value="DoAttack" />
+      <TriggerScript ScriptName="" />
+    </Trigger>
+    <Targets>
+      <TargetScript ScriptName="Trg_MeleeTargeting" />
+      <TargetCountRange MinimumCount="1" MaximumCount="1" TargetIndication="Random" />
+    </Targets>
+    <Activation ScriptName="Act_Damage" />
+    <ChallengeType Value="TypePhysical" />
+    <SubskillAttributesOnLevel Level="0" PowerLevel="0.0">
+      <MainAtt Amount="0" Tag="TAG-MYSTICISM" />
+    </SubskillAttributesOnLevel>
+    <SubskillAttributesOnLevel Level="1" PowerLevel="10.0">
+      <MainAtt Amount="0.67" Tag="TAG-MYSTICISM" />
+    </SubskillAttributesOnLevel>
+    <SubskillAttributesOnLevel Level="2" PowerLevel="30.0">
+      <MainAtt Amount="0.8" Tag="TAG-MYSTICISM" />
+    </SubskillAttributesOnLevel>
+    <SubskillAttributesOnLevel Level="3" PowerLevel="90.0">
+      <MainAtt Amount="0.94" Tag="TAG-MYSTICISM" />
+    </SubskillAttributesOnLevel>
+    <SubskillAttributesOnLevel Level="4" PowerLevel="250.0">
+      <MainAtt Amount="1.1" Tag="TAG-MYSTICISM" />
+    </SubskillAttributesOnLevel>
+    <SubskillAttributesOnLevel Level="5" PowerLevel="500.0">
+      <MainAtt Amount="1.25" Tag="TAG-MYSTICISM" />
+    </SubskillAttributesOnLevel>
+  </SUBSKILL-FCP_NATURAL_MERMAID>
+  <SUBSKILL-FCP_NATURAL_ENT Delay="5.5" Animation="Hit2" Sound="SubskillClawHit">
+    <DescriptionInfo Name="DES_FCP_NATURAL_ENT" Description="DES_FCP_NATURAL_ENT_DES" IconName="FCPNaturalEnt" />
+    <ShortInfo TriggerIcon="TAG-TRIGGER_DO_ATTACK_MELEE" DamageIcon="TAG-DAMAGE_NORMAL" TargetIcon="TAG-TARGET_SINGLE_MELEE_ENEMY" AttackInfo="{SCRIPT:SI_Damage}" />
+    <Trigger Priority="1" RequiredToBeInFrontline="TRUE" RequiredToBeInBackline="FALSE">
+      <TriggerGroup Value="DoAttack" />
+      <TriggerScript ScriptName="" />
+    </Trigger>
+    <Targets>
+      <TargetScript ScriptName="Trg_MeleeTargeting" />
+      <TargetCountRange MinimumCount="1" MaximumCount="1" TargetIndication="Random" />
+    </Targets>
+    <Activation ScriptName="Act_Damage" />
+    <ChallengeType Value="TypePhysical" />
+    <SubskillAttributesOnLevel Level="0" PowerLevel="0.0">
+      <MainAtt Amount="0" Tag="TAG-STRENGTH" />
+    </SubskillAttributesOnLevel>
+    <SubskillAttributesOnLevel Level="1" PowerLevel="10.0">
+      <MainAtt Amount="0.67" Tag="TAG-STRENGTH" />
+    </SubskillAttributesOnLevel>
+    <SubskillAttributesOnLevel Level="2" PowerLevel="30.0">
+      <MainAtt Amount="0.8" Tag="TAG-STRENGTH" />
+    </SubskillAttributesOnLevel>
+    <SubskillAttributesOnLevel Level="3" PowerLevel="90.0">
+      <MainAtt Amount="0.94" Tag="TAG-STRENGTH" />
+    </SubskillAttributesOnLevel>
+    <SubskillAttributesOnLevel Level="4" PowerLevel="250.0">
+      <MainAtt Amount="1.1" Tag="TAG-STRENGTH" />
+    </SubskillAttributesOnLevel>
+    <SubskillAttributesOnLevel Level="5" PowerLevel="500.0">
+      <MainAtt Amount="1.25" Tag="TAG-STRENGTH" />
+    </SubskillAttributesOnLevel>
+  </SUBSKILL-FCP_NATURAL_ENT>
 </SUBSKILLS_CHALLENGES>

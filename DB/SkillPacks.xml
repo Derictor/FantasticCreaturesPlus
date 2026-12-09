@@ -24,6 +24,7 @@
     <GuarantedSkill Value="SKILL-FCP_ABYSSAL_SONG" />
     <GuarantedSkill Value="SKILL-FCP_WATER_BREATHING" />
     <GuarantedSkill Value="SKILL-FCP_DEEP_SIGHT" />
+    <GuarantedSkill Value="SKILL-FCP_NATURAL_MERMAID" />
     <SkillGroupFilters>
       <SkillGroupSingleFilter Name="Fallback" Requirement="NecessaryType" />
     </SkillGroupFilters>
@@ -53,6 +54,7 @@
     <GuarantedSkill Value="SKILL-FCP_ROOT_GRASP" />
     <GuarantedSkill Value="SKILL-FCP_STONE_BARK" />
     <GuarantedSkill Value="SKILL-FCP_FOREST_GUARDIAN" />
+    <GuarantedSkill Value="SKILL-FCP_NATURAL_ENT" />
     <SkillGroupFilters>
       <SkillGroupSingleFilter Name="Fallback" Requirement="NecessaryType" />
     </SkillGroupFilters>
@@ -97,6 +99,7 @@
     <RarityRange MinimumCount="0" MaximumCount="100" />
     <GuarantedSkill Value="SKILL-FCP_CHILD_MERMAID_GROW" />
     <GuarantedSkill Value="SKILL-FCP_CHILD_MERMAID_GROW_UP" />
+    <GuarantedSkill Value="SKILL-FCP_NATURAL_MERMAID" />
     <SkillGroupFilters>
       <SkillGroupSingleFilter Name="Fallback" Requirement="NecessaryType" />
     </SkillGroupFilters>
@@ -123,6 +126,7 @@
     <RarityRange MinimumCount="0" MaximumCount="100" />
     <GuarantedSkill Value="SKILL-FCP_CHILD_ENT_GROW" />
     <GuarantedSkill Value="SKILL-FCP_CHILD_ENT_GROW_UP" />
+    <GuarantedSkill Value="SKILL-FCP_NATURAL_ENT" />
     <SkillGroupFilters>
       <SkillGroupSingleFilter Name="Fallback" Requirement="NecessaryType" />
     </SkillGroupFilters>
@@ -170,6 +174,7 @@
     <GuarantedSkill Value="SKILL-FCP_YOUNG_MERMAID_ACTIVE" />
     <GuarantedSkill Value="SKILL-FCP_YOUNG_MERMAID_AWAKENING" />
     <GuarantedSkill Value="SKILL-FCP_YOUNG_MERMAID_GROW_UP" />
+    <GuarantedSkill Value="SKILL-FCP_NATURAL_MERMAID" />
     <SkillGroupFilters>
       <SkillGroupSingleFilter Name="Fallback" Requirement="NecessaryType" />
     </SkillGroupFilters>
@@ -199,6 +204,7 @@
     <GuarantedSkill Value="SKILL-FCP_YOUNG_ENT_ACTIVE" />
     <GuarantedSkill Value="SKILL-FCP_YOUNG_ENT_AWAKENING" />
     <GuarantedSkill Value="SKILL-FCP_YOUNG_ENT_GROW_UP" />
+    <GuarantedSkill Value="SKILL-FCP_NATURAL_ENT" />
     <SkillGroupFilters>
       <SkillGroupSingleFilter Name="Fallback" Requirement="NecessaryType" />
     </SkillGroupFilters>

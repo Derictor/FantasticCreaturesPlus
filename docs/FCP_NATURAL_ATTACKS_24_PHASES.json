@@ -1,0 +1,177 @@
+{
+  "metadata": {
+    "description": "Six new natural attack pack bindings; two new skill definitions and challenge subskills.",
+    "gated": "No damage changes to original skills; new damage uses native Wolf natural scaling; Mermaid Mysticism, Ent Strength",
+    "total_species": 8,
+    "phases_per_species": 3,
+    "natural_attack_slots": 24,
+    "new_skills": [
+      "SKILL-FCP_NATURAL_MERMAID",
+      "SKILL-FCP_NATURAL_ENT"
+    ],
+    "new_subskills": [
+      "SUBSKILL-FCP_NATURAL_MERMAID",
+      "SUBSKILL-FCP_NATURAL_ENT"
+    ],
+    "new_art": [
+      "Images/Icons/Skills/natural_mermaid_tail.png",
+      "Images/Icons/Skills/natural_ent_branch.png"
+    ],
+    "changed": [
+      "DB\\Abilities.xml",
+      "DB\\BeastAttacks.xml",
+      "DB\\SkillPacks.xml",
+      "DB\\DATABASE_DES_LOCALIZATION_FCP.xml",
+      "info.txt"
+    ],
+    "one_skill_per_phase": true,
+    "test_status": "Static XML verified; no runtime game test yet",
+    "models": "Wolf1 Wolf2 Wolf3 and Snake Snake2 SnakeRoyal retained. No 3D asset changes."
+  },
+  "entries": [
+    {
+      "species": "GRIFFIN",
+      "stage": "CHILD_",
+      "pack": "SKILL_PACK-FCP_CHILD_GRIFFIN",
+      "natural": "SKILL-FCP_NATURAL_GRIFFIN"
+    },
+    {
+      "species": "GRIFFIN",
+      "stage": "YOUNG_",
+      "pack": "SKILL_PACK-FCP_YOUNG_GRIFFIN",
+      "natural": "SKILL-FCP_NATURAL_GRIFFIN"
+    },
+    {
+      "species": "GRIFFIN",
+      "stage": "ADULT",
+      "pack": "SKILL_PACK-FCP_GRIFFIN",
+      "natural": "SKILL-FCP_NATURAL_GRIFFIN"
+    },
+    {
+      "species": "KIRIN",
+      "stage": "CHILD_",
+      "pack": "SKILL_PACK-FCP_CHILD_KIRIN",
+      "natural": "SKILL-FCP_NATURAL_KIRIN"
+    },
+    {
+      "species": "KIRIN",
+      "stage": "YOUNG_",
+      "pack": "SKILL_PACK-FCP_YOUNG_KIRIN",
+      "natural": "SKILL-FCP_NATURAL_KIRIN"
+    },
+    {
+      "species": "KIRIN",
+      "stage": "ADULT",
+      "pack": "SKILL_PACK-FCP_KIRIN",
+      "natural": "SKILL-FCP_NATURAL_KIRIN"
+    },
+    {
+      "species": "MERMAID",
+      "stage": "CHILD_",
+      "pack": "SKILL_PACK-FCP_CHILD_MERMAID",
+      "natural": "SKILL-FCP_NATURAL_MERMAID"
+    },
+    {
+      "species": "MERMAID",
+      "stage": "YOUNG_",
+      "pack": "SKILL_PACK-FCP_YOUNG_MERMAID",
+      "natural": "SKILL-FCP_NATURAL_MERMAID"
+    },
+    {
+      "species": "MERMAID",
+      "stage": "ADULT",
+      "pack": "SKILL_PACK-FCP_MERMAID",
+      "natural": "SKILL-FCP_NATURAL_MERMAID"
+    },
+    {
+      "species": "PHOENIX",
+      "stage": "CHILD_",
+      "pack": "SKILL_PACK-FCP_CHILD_PHOENIX",
+      "natural": "SKILL-FCP_NATURAL_PHOENIX"
+    },
+    {
+      "species": "PHOENIX",
+      "stage": "YOUNG_",
+      "pack": "SKILL_PACK-FCP_YOUNG_PHOENIX",
+      "natural": "SKILL-FCP_NATURAL_PHOENIX"
+    },
+    {
+      "species": "PHOENIX",
+      "stage": "ADULT",
+      "pack": "SKILL_PACK-FCP_PHOENIX",
+      "natural": "SKILL-FCP_NATURAL_PHOENIX"
+    },
+    {
+      "species": "UNICORN",
+      "stage": "CHILD_",
+      "pack": "SKILL_PACK-FCP_CHILD_UNICORN",
+      "natural": "SKILL-FCP_NATURAL_UNICORN"
+    },
+    {
+      "species": "UNICORN",
+      "stage": "YOUNG_",
+      "pack": "SKILL_PACK-FCP_YOUNG_UNICORN",
+      "natural": "SKILL-FCP_NATURAL_UNICORN"
+    },
+    {
+      "species": "UNICORN",
+      "stage": "ADULT",
+      "pack": "SKILL_PACK-FCP_UNICORN",
+      "natural": "SKILL-FCP_NATURAL_UNICORN"
+    },
+    {
+      "species": "ENT",
+      "stage": "CHILD_",
+      "pack": "SKILL_PACK-FCP_CHILD_ENT",
+      "natural": "SKILL-FCP_NATURAL_ENT"
+    },
+    {
+      "species": "ENT",
+      "stage": "YOUNG_",
+      "pack": "SKILL_PACK-FCP_YOUNG_ENT",
+      "natural": "SKILL-FCP_NATURAL_ENT"
+    },
+    {
+      "species": "ENT",
+      "stage": "ADULT",
+      "pack": "SKILL_PACK-FCP_ENT",
+      "natural": "SKILL-FCP_NATURAL_ENT"
+    },
+    {
+      "species": "BASILISK",
+      "stage": "CHILD_",
+      "pack": "SKILL_PACK-FCP_CHILD_BASILISK",
+      "natural": "SKILL-FCP_NATURAL_BASILISK"
+    },
+    {
+      "species": "BASILISK",
+      "stage": "YOUNG_",
+      "pack": "SKILL_PACK-FCP_YOUNG_BASILISK",
+      "natural": "SKILL-FCP_NATURAL_BASILISK"
+    },
+    {
+      "species": "BASILISK",
+      "stage": "ADULT",
+      "pack": "SKILL_PACK-FCP_BASILISK",
+      "natural": "SKILL-FCP_NATURAL_BASILISK"
+    },
+    {
+      "species": "WOLF",
+      "stage": "CHILD_",
+      "pack": "SKILL_PACK-FCP_CHILD_WOLF",
+      "natural": "SKILL-FCP_NATURAL_WOLF"
+    },
+    {
+      "species": "WOLF",
+      "stage": "YOUNG_",
+      "pack": "SKILL_PACK-FCP_YOUNG_WOLF",
+      "natural": "SKILL-FCP_NATURAL_WOLF"
+    },
+    {
+      "species": "WOLF",
+      "stage": "ADULT",
+      "pack": "SKILL_PACK-FCP_WOLF",
+      "natural": "SKILL-FCP_NATURAL_WOLF"
+    }
+  ]
+}

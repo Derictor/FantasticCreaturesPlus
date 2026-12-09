@@ -569,4 +569,16 @@
     <SkillSubskill Value="SUBSKILL-FCP_NATURAL_WOLF" />
     <SkillGroupFilter Value="FCP_NATURAL_WOLF" />
   </SKILL-FCP_NATURAL_WOLF>
+  <SKILL-FCP_NATURAL_MERMAID Rarity="0">
+    <DescriptionInfo Name="DES_FCP_NATURAL_MERMAID" Description="DES_FCP_NATURAL_MERMAID_DES" IconName="FCPNaturalMermaid" />
+    <BaseEssence Amount="5" Tag="TAG-ESSENCE_GRAY" />
+    <SkillSubskill Value="SUBSKILL-FCP_NATURAL_MERMAID" />
+    <SkillGroupFilter Value="FCP_NATURAL_MERMAID" />
+  </SKILL-FCP_NATURAL_MERMAID>
+  <SKILL-FCP_NATURAL_ENT Rarity="0">
+    <DescriptionInfo Name="DES_FCP_NATURAL_ENT" Description="DES_FCP_NATURAL_ENT_DES" IconName="FCPNaturalEnt" />
+    <BaseEssence Amount="5" Tag="TAG-ESSENCE_GRAY" />
+    <SkillSubskill Value="SUBSKILL-FCP_NATURAL_ENT" />
+    <SkillGroupFilter Value="FCP_NATURAL_ENT" />
+  </SKILL-FCP_NATURAL_ENT>
 </SKILLS_1_NATURAL>
