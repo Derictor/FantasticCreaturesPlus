@@ -1,0 +1,10 @@
+﻿Espécie;Fase;Subraça;Raça;Ícone racial atual;Arquivo;Pixels;Profissão;Correção
+Mermaid;Filhote;SUBRACE-FCP_CHILD_MERMAID;RACE-FCPCHILDMERMAID;FCPLineageMermaid;Images/Icons/icon_lineage_mermaid.png;(768, 768);Não se aplica;Refinar emblema, testar legibilidade em 32px
+Mermaid;Jovem;SUBRACE-FCP_YOUNG_MERMAID;RACE-FCPYOUNGMERMAID;FCPLineageMermaid;Images/Icons/icon_lineage_mermaid.png;(768, 768);Não se aplica;Refinar emblema, testar legibilidade em 32px
+Mermaid;Adulto;SUBRACE-FCP_MERMAID;RACE-FCPMERMAID;FCPLineageMermaid;Images/Icons/icon_lineage_mermaid.png;(768, 768);Não se aplica;Refinar emblema, testar legibilidade em 32px
+Wolf;Filhote;SUBRACE-FCP_CHILD_WOLF;RACE-FCPCHILDWOLF;FCPLineageWolf;Images/Icons/icon_lineage_wolf.png;(768, 768);Não se aplica;Refinar emblema, testar legibilidade em 32px
+Wolf;Jovem;SUBRACE-FCP_YOUNG_WOLF;RACE-FCPYOUNGWOLF;FCPLineageWolf;Images/Icons/icon_lineage_wolf.png;(768, 768);Não se aplica;Refinar emblema, testar legibilidade em 32px
+Wolf;Adulto;SUBRACE-FCP_WOLF;RACE-FCPWOLF;FCPLineageWolf;Images/Icons/icon_lineage_wolf.png;(768, 768);Não se aplica;Refinar emblema, testar legibilidade em 32px
+Ent;Filhote;SUBRACE-FCP_CHILD_ENT;RACE-FCPCHILDENT;FCPLineageEnt;Images/Icons/icon_lineage_ent.png;(768, 768);Não se aplica;Refinar emblema, testar legibilidade em 32px
+Ent;Jovem;SUBRACE-FCP_YOUNG_ENT;RACE-FCPYOUNGENT;FCPLineageEnt;Images/Icons/icon_lineage_ent.png;(768, 768);Não se aplica;Refinar emblema, testar legibilidade em 32px
+Ent;Adulto;SUBRACE-FCP_ENT;RACE-FCPENT;FCPLineageEnt;Images/Icons/icon_lineage_ent.png;(768, 768);Não se aplica;Refinar emblema, testar legibilidade em 32px
