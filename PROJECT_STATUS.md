@@ -54,3 +54,9 @@ Comprovar que encontros aparecem após o mínimo e continuam possíveis; checar 
 - Agora: 24 encontros filtrados; jovens iniciam elegibilidade nos turnos 20–29, com chance de 10% quando avaliados. Branch de reparo isolada e backup.
 - Futuro: conferir carregamento, ocorrência em campanhas descartáveis e repetição/coop antes de integrar ao principal.
 
+
+## 2026-12-09 — Ataque natural da Sereia e Ent comprovado em personagem recém-criado
+- ANTES: 6 pacotes de fases sem ataque natural para Sereia e Ent; 18/24 pacotes atendiam a regra.
+- AGORA: 24/24 pacotes com exatamente um ataque natural; novos Golpe de Cauda e Golpe de Galho com ícones exclusivos e descrições PT-BR. Campanha descartável QAATAQUES1209 provou ambos no Characters List (página 3). Backups SHA256 e script de rollback; 55/55 saves originais preservados.
+- DEPOIS: testar as ativações num combate por cartas, os estágios jovem/adulto e refinar a ordem/ícones das habilidades que ficaram na terceira página. Ver QA_NATURAL_ATTACKS_20261209.md.
+
