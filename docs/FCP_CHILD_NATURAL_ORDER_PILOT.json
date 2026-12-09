@@ -1,0 +1,46 @@
+{
+  "status": "Experimental only, not installed in game",
+  "reason": "Native skills hidden on page three in QA",
+  "records": [
+    {
+      "pack": "SKILL_PACK-FCP_CHILD_MERMAID",
+      "before": [
+        "SKILL-FCP_CHILD_MERMAID_GROW",
+        "SKILL-FCP_CHILD_MERMAID_GROW_UP",
+        "SKILL-FCP_NATURAL_MERMAID"
+      ],
+      "after": [
+        "SKILL-FCP_NATURAL_MERMAID",
+        "SKILL-FCP_CHILD_MERMAID_GROW",
+        "SKILL-FCP_CHILD_MERMAID_GROW_UP"
+      ]
+    },
+    {
+      "pack": "SKILL_PACK-FCP_CHILD_WOLF",
+      "before": [
+        "SKILL-FCP_CHILD_WOLF_GROW",
+        "SKILL-FCP_CHILD_WOLF_GROW_UP",
+        "SKILL-FCP_NATURAL_WOLF"
+      ],
+      "after": [
+        "SKILL-FCP_NATURAL_WOLF",
+        "SKILL-FCP_CHILD_WOLF_GROW",
+        "SKILL-FCP_CHILD_WOLF_GROW_UP"
+      ]
+    },
+    {
+      "pack": "SKILL_PACK-FCP_CHILD_ENT",
+      "before": [
+        "SKILL-FCP_CHILD_ENT_GROW",
+        "SKILL-FCP_CHILD_ENT_GROW_UP",
+        "SKILL-FCP_NATURAL_ENT"
+      ],
+      "after": [
+        "SKILL-FCP_NATURAL_ENT",
+        "SKILL-FCP_CHILD_ENT_GROW",
+        "SKILL-FCP_CHILD_ENT_GROW_UP"
+      ]
+    }
+  ],
+  "mechanics_changed": false
+}
